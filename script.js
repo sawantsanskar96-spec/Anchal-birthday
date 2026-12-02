@@ -3,7 +3,7 @@
    ===================================================== */
 const CONFIG = {
   music: 'assets/music/background.mp3',
-  voice: 'assets/audio/birthday-voice.mp3',
+  voice: 'assets/audio/birthday-voice.mp3.mpeg',
 
   // ---- ACT 1: five missions (answer = index of the correct option) ----
   quest: [
