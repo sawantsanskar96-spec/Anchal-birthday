@@ -62,7 +62,8 @@ const CONFIG = {
 const $ = id => document.getElementById(id);
 const KEY = 'aanchall-universe-v1';
 let state = { keys: [false, false, false, false, false], unlocked: false, seen: [] };
-try { Object.assign(state, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
+// Start fresh on every visit: old saved progress is wiped when the page loads.
+try { localStorage.removeItem(KEY); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
 
 function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2600); }
