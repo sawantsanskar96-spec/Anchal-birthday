@@ -58,7 +58,7 @@ const CONFIG = {
   ]
 };
 
-/* ================== HELPERS ================== */
+* ================== HELPERS ================== */
 const $ = id => document.getElementById(id);
 const KEY = 'aanchall-universe-v1';
 let state = { keys: [false, false, false, false, false], unlocked: false, seen: [] };
